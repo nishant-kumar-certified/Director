@@ -1,0 +1,127 @@
+:root {
+  color-scheme: light;
+  --paper: #8ab8eb;
+  --paper-light: #f4f4f4;
+  --ink: #111;
+  --muted: #555;
+  --red: #084fa8;
+  --green: #347b37;
+  --line: #a4a4a4;
+  font-family: Tahoma, Verdana, sans-serif;
+}
+
+* { box-sizing: border-box; }
+
+body {
+  margin: 0;
+  min-width: 320px;
+  color: var(--ink);
+  background-color: var(--paper);
+  background-image: linear-gradient(135deg, #c9e6ff 0%, #82b8ed 45%, #4b88d1 100%);
+}
+
+button, textarea { font: inherit; }
+button, .upload-button { -webkit-tap-highlight-color: transparent; }
+button:focus-visible, textarea:focus-visible, .upload-button:focus-within { outline: 3px solid #bc6e35; outline-offset: 3px; }
+
+.topbar {
+  height: 74px;
+  max-width: 1180px;
+  margin: 0 auto;
+  padding: 0 28px;
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  border-bottom: 1px solid #00479a;
+  background: linear-gradient(#3d92f5 0%, #1769d2 8%, #0755c9 48%, #0c65d8 52%, #2c83ee 100%);
+  color: white;
+}
+
+.brand { display: flex; align-items: center; gap: 11px; color: white; text-decoration: none; font-size: 12px; font-weight: 700; letter-spacing: .04em; text-shadow: 1px 1px #164c98; }
+.brand small { display: block; margin-top: 3px; color: #e5f1ff; font: 9px Tahoma, sans-serif; letter-spacing: .02em; }
+.brand-mark { width: 35px; height: 35px; display: grid; place-items: center; background: linear-gradient(145deg, #9be24f, #188516); color: white; border: 2px solid #d5edff; border-radius: 5px 12px 5px 12px; box-shadow: 1px 2px 2px #123b77; font: 700 16px Georgia, serif; letter-spacing: -2px; }
+.top-note, .eyebrow, .panel-index, .card-heading label, .card-footer, .text-button, .upload-button, .download-button, .clear-button, footer { font-family: Tahoma, Verdana, sans-serif; }
+.top-note { display: flex; align-items: center; gap: 8px; color: #eff7ff; font-size: 10px; letter-spacing: .03em; }
+.status-dot { width: 7px; height: 7px; border-radius: 50%; background: #9af243; box-shadow: 0 0 0 3px #d4ff9d40; }
+
+main { max-width: 1180px; margin: 0 auto; padding: 0 28px; }
+.intro { padding: 54px 0 34px; text-align: center; }
+.eyebrow { margin: 0 0 13px; color: #063e89; font-size: 10px; letter-spacing: .1em; }
+.eyebrow span { font-size: 16px; vertical-align: -1px; }
+h1 { margin: 0; font: 700 clamp(32px, 5.2vw, 58px)/1.08 Tahoma, Verdana, sans-serif; letter-spacing: -.035em; color: #102f58; text-shadow: 1px 2px #eaf5ff; }
+h1 span { color: #0754ad; }
+.intro-copy { max-width: 535px; margin: 15px auto 19px; color: #18395d; font-size: 14px; line-height: 1.65; }
+.promise-row { display: flex; justify-content: center; flex-wrap: wrap; gap: 18px; color: #173c67; font: 10px Tahoma, sans-serif; }
+
+.converter-panel { padding: 25px 27px 20px; background: #ece9d8; border: 2px solid #fff; outline: 1px solid #6b6b6b; box-shadow: 5px 6px 0 #1b4e8d55; }
+.panel-heading { display: flex; justify-content: space-between; align-items: center; margin-bottom: 18px; }
+.panel-index { color: #164b8a; font-size: 9px; letter-spacing: .08em; }
+.panel-heading h2 { margin: 4px 0 0; font: 700 22px Tahoma, Verdana, sans-serif; color: #152f51; }
+.paperclip { color: var(--green); font-size: 25px; }
+.workbench { display: grid; grid-template-columns: minmax(0, 1fr) 64px minmax(0, 1fr); align-items: stretch; }
+.text-card { min-width: 0; overflow: hidden; border: 1px solid #7f9db9; background: white; }
+.output-card { background: #fff; }
+.card-heading { height: 42px; display: flex; justify-content: space-between; align-items: center; padding: 0 13px; border-bottom: 1px solid #9db8d3; background: linear-gradient(#eaf4ff, #c7ddf3); }
+.card-heading label { color: #18395e; font-size: 9px; letter-spacing: .04em; font-weight: 700; }
+.language-tag, .legacy-tag { margin-left: 5px; padding: 3px 5px; background: #d7e8f9; color: #274c73; font: 9px Tahoma, sans-serif; letter-spacing: 0; }
+.legacy-tag { background: #b7d4f2; color: #183f70; }
+.text-button { padding: 5px 8px; border: 1px solid #7f9db9; border-radius: 3px; background: linear-gradient(#fff, #dceaf7); color: #173e6b; cursor: pointer; font-size: 9px; }
+.text-button:hover, .clear-button:hover { color: #071d39; background: #c6e0fa; }
+textarea { display: block; width: 100%; height: 198px; resize: vertical; min-height: 130px; padding: 15px; border: 0; outline: 0; background: transparent; color: var(--ink); font: 15px/1.7 Tahoma, sans-serif; }
+textarea::placeholder { color: #777; }
+#convertedText { font: 18px/1.7 "Kruti Dev 010", Mangal, sans-serif; }
+.card-footer { min-height: 36px; display: flex; justify-content: space-between; align-items: center; gap: 8px; padding: 0 11px; border-top: 1px solid #9db8d3; background: #eaf2fa; color: #405d7b; font-size: 9px; }
+.upload-button { padding: 6px 8px; border: 1px solid #7f9db9; border-radius: 3px; color: #18395e; background: linear-gradient(#fff, #dceaf7); cursor: pointer; font-size: 9px; }
+.upload-button:hover { background: #c6e0fa; color: #102c4d; }
+.font-hint { text-align: right; }
+.direction { display: grid; align-content: center; justify-items: center; color: #135bb0; }
+.direction span { font: 26px Tahoma, sans-serif; }
+.direction small { margin-top: 1px; color: #365b83; font: 8px/1.4 Tahoma, sans-serif; text-align: center; letter-spacing: .02em; }
+
+.notice { display: flex; align-items: flex-start; gap: 9px; margin-top: 15px; color: #425b74; font-size: 11px; line-height: 1.5; }
+.notice-icon { display: inline-grid; flex: 0 0 16px; width: 16px; height: 16px; place-items: center; border: 1px solid #6487ae; border-radius: 50%; color: #315981; font: 10px Georgia, serif; }
+.panel-actions { display: flex; justify-content: space-between; align-items: center; margin-top: 17px; padding-top: 15px; border-top: 1px solid #a4a4a4; }
+.clear-button { padding: 8px 12px; border: 1px solid #7f9db9; border-radius: 3px; background: linear-gradient(#fff, #dceaf7); color: #173e6b; cursor: pointer; font-size: 10px; }
+.download-actions { display: flex; gap: 9px; }
+.download-button { min-width: 145px; padding: 11px 13px; border: 1px solid #7f9db9; border-radius: 3px; background: linear-gradient(#fff, #dceaf7); color: #173e6b; cursor: pointer; font-size: 10px; font-weight: 700; }
+.download-button:hover { background: linear-gradient(#fff, #c5dff9); }
+.word-button { background: linear-gradient(#fff, #dceaf7); color: #173e6b; }
+.pdf-button { background: linear-gradient(#ecf7ff, #b8d8f6); color: #0e447c; }
+.download-button span { margin-right: 5px; font-size: 14px; }
+.download-button small { margin-left: 5px; opacity: .7; font-size: 8px; }
+
+.footnotes { display: grid; grid-template-columns: 1fr 1fr; gap: 34px; padding: 30px 2px 34px; }
+.footnote { display: flex; gap: 12px; }
+.footnote-number { display: grid; flex: 0 0 25px; width: 25px; height: 25px; place-items: center; border: 1px solid #4076b1; color: #084fa8; background: #e5f2ff; font: 10px Tahoma, sans-serif; }
+.footnote h3 { margin: 1px 0 5px; font: 700 14px Tahoma, Verdana, sans-serif; color: #102f58; }
+.footnote p { max-width: 410px; margin: 0; color: #18395d; font-size: 11px; line-height: 1.6; }
+footer { max-width: 1180px; min-height: 51px; margin: 0 auto; padding: 0 28px; display: flex; align-items: center; justify-content: space-between; border-top: 1px solid #3972b1; color: #163d68; font-size: 9px; letter-spacing: .03em; }
+footer span span { color: #084fa8; font-size: 13px; }
+
+@media (max-width: 700px) {
+  .topbar { height: 64px; padding: 0 18px; }
+  .top-note { font-size: 8px; letter-spacing: .02em; }
+  main { padding: 0 16px; }
+  .intro { padding: 42px 0 27px; }
+  .intro-copy { font-size: 13px; }
+  .promise-row { gap: 9px 14px; font-size: 9px; }
+  .converter-panel { padding: 20px 16px 16px; box-shadow: 5px 5px 0 var(--ink); }
+  .workbench { grid-template-columns: 1fr; gap: 10px; }
+  .direction { display: flex; gap: 7px; }
+  .direction span { transform: rotate(90deg); font-size: 22px; }
+  .direction small br { display: none; }
+  textarea { height: 155px; }
+  .footnotes { grid-template-columns: 1fr; gap: 18px; padding: 25px 2px; }
+  footer { padding: 0 16px; font-size: 7px; letter-spacing: .03em; }
+}
+
+@media (max-width: 430px) {
+  .brand { font-size: 10px; }
+  .brand-mark { width: 31px; height: 31px; }
+  .top-note { max-width: 116px; text-align: right; line-height: 1.4; }
+  .panel-heading h2 { font-size: 19px; }
+  .download-actions { gap: 7px; }
+  .download-button { min-width: 0; padding: 10px 8px; font-size: 9px; }
+  .clear-button { font-size: 9px; }
+  .font-hint { max-width: 145px; }
+}

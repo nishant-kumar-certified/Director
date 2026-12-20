@@ -1,0 +1,106 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <meta name="theme-color" content="#245edb">
+    <meta name="description" content="Free, private Mangal Unicode to Kruti Dev 010 text converter. Convert text or extract it from a PDF.">
+    <title>Mangal to Kruti Dev 010 — Typewriter Club</title>
+    <link rel="stylesheet" href="style.css">
+    <script defer src="https://cdnjs.cloudflare.com/ajax/libs/pdf.js/3.11.174/pdf.min.js"></script>
+    <script defer src="script.js"></script>
+  </head>
+  <body>
+    <header class="topbar">
+      <a class="brand" href="#" aria-label="Typewriter Club home">
+        <span class="brand-mark" aria-hidden="true">Aa</span>
+        <span>TYPEWRITER CLUB <small>EST. NINETEEN-NINETY-SOMETHING</small></span>
+      </a>
+      <span class="top-note"><span class="status-dot"></span> FREE FOREVER · NO SIGN-UP</span>
+    </header>
+
+    <main>
+      <section class="intro">
+        <p class="eyebrow"><span>✳</span> THE LITTLE FONT WORKSHOP</p>
+        <h1>Mangal to <span>Kruti Dev 010</span></h1>
+        <p class="intro-copy">A simple, free typewriter-era converter. Drop in your Hindi text, make the switch, and take your files with you.</p>
+        <div class="promise-row">
+          <span>↗ No character limit</span>
+          <span>▧ PDF text extraction</span>
+          <span>⌂ Private in your browser</span>
+        </div>
+      </section>
+
+      <section class="converter-panel" aria-label="Font converter">
+        <div class="panel-heading">
+          <div>
+            <span class="panel-index">01 / CONVERT</span>
+            <h2>Your text, your typeface.</h2>
+          </div>
+          <span class="paperclip" aria-hidden="true">✳</span>
+        </div>
+
+        <div class="workbench">
+          <section class="text-card" aria-labelledby="input-title">
+            <div class="card-heading">
+              <label id="input-title" for="sourceText">MANGAL / UNICODE <span class="language-tag">हिंदी</span></label>
+              <button class="text-button" id="sampleButton" type="button">TRY A SAMPLE ↗</button>
+            </div>
+            <textarea id="sourceText" spellcheck="false" placeholder="यहाँ अपना हिंदी टेक्स्ट लिखें या पेस्ट करें…&#10;&#10;Write or paste Hindi text here. There is no character limit." aria-describedby="sourceCount"></textarea>
+            <div class="card-footer">
+              <span id="sourceCount">0 characters</span>
+              <label class="upload-button" for="pdfInput">＋ OPEN PDF</label>
+              <input id="pdfInput" type="file" accept="application/pdf,.pdf" hidden>
+            </div>
+          </section>
+
+          <div class="direction" aria-hidden="true">
+            <span>→</span>
+            <small>FONT<br>SWAP</small>
+          </div>
+
+          <section class="text-card output-card" aria-labelledby="output-title">
+            <div class="card-heading">
+              <label id="output-title" for="convertedText">KRUTI DEV 010 <span class="legacy-tag">LEGACY</span></label>
+              <button class="text-button" id="copyButton" type="button">COPY ↗</button>
+            </div>
+            <textarea id="convertedText" spellcheck="false" readonly placeholder="Your converted text will appear here…" aria-describedby="outputCount"></textarea>
+            <div class="card-footer">
+              <span id="outputCount">0 characters</span>
+              <span class="font-hint">Uses Kruti Dev 010 if installed on this device</span>
+            </div>
+          </section>
+        </div>
+
+        <div class="notice" id="statusMessage" role="status" aria-live="polite">
+          <span class="notice-icon" aria-hidden="true">i</span>
+          <span>PDF text extraction stays on this device; scanned PDFs need OCR. Legacy text needs Kruti Dev 010 installed on the device opening a copy or export.</span>
+        </div>
+
+        <div class="panel-actions">
+          <button class="clear-button" id="clearButton" type="button">CLEAR ALL</button>
+          <div class="download-actions">
+            <button class="download-button word-button" id="wordButton" type="button"><span aria-hidden="true">↓</span> WORD FILE <small>.DOC</small></button>
+            <button class="download-button pdf-button" id="pdfButton" type="button"><span aria-hidden="true">↓</span> SAVE PDF <small>.PDF</small></button>
+          </div>
+        </div>
+      </section>
+
+      <section class="footnotes">
+        <div class="footnote">
+          <span class="footnote-number">A</span>
+          <div><h3>Old-school, no fuss.</h3><p>Convert as much text as you need, for free. No account, no upload to a server, no hidden character cap.</p></div>
+        </div>
+        <div class="footnote">
+          <span class="footnote-number">B</span>
+          <div><h3>A note on legacy fonts.</h3><p>Kruti Dev uses a legacy encoding, not Unicode. Install Kruti Dev 010 on your computer to display converted text as Hindi in Word and other apps.</p></div>
+        </div>
+      </section>
+    </main>
+
+    <footer>
+      <span>MADE FOR THE LOVE OF TYPE &amp; TEA <span aria-hidden="true">☕</span></span>
+      <span>YOUR TEXT STAYS ON YOUR DEVICE</span>
+    </footer>
+  </body>
+</html>
